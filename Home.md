@@ -1,3 +1,5 @@
 Welcome to the wiki wiki!
 
-Pake 1
+Page 1
+
+To [sub page](https://github.com/combox-ai/wiki/wiki/subpage)
